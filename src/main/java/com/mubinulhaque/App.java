@@ -1,0 +1,23 @@
+package com.mubinulhaque;
+
+import java.util.Scanner;
+
+public class App {
+    static Scanner stdin;
+
+    public static Player player1;
+    public static Player player2;
+
+    static void main(String[] args) {
+        stdin = new Scanner(System.in);
+        enterNames();
+    }
+
+    public static void enterNames() {
+        System.out.print("Player 1, please enter your name: ");
+        player1 = new Player(stdin.nextLine());
+
+        System.out.print("Player 2, please enter your name: ");
+        player2 = new Player(stdin.nextLine());
+    }
+}
