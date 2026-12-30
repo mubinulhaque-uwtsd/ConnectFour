@@ -19,7 +19,7 @@ public class Board {
         // Print every row of the board
         for (char[] row : board) {
             for (char counter : row) {
-                if (Character.isWhitespace(counter)) {
+                if (Character.isWhitespace(counter) || (int)counter == 0) {
                     System.out.print("- ");
                 } else {
                     System.out.printf("%s ", counter);
