@@ -2,9 +2,9 @@
 An implementation of Connect 4 in Java, with unit tests in JUnit.
 
 ## Requirements
-- Maven
+- Maven 3.10
 - Java 25
-- Bash
+- Bash 3.2.57
 
 ## How to Run
 A script is provided with this project. Run the following command in your terminal to compile and run the project:
