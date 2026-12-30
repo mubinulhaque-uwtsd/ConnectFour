@@ -1,16 +1,10 @@
 package com.mubinulhaque;
 
-import java.util.Arrays;
-
 public class Board {
     char[][] board;
 
     public Board() {
         board = new char[6][6];
-
-        for (char[] chars : board) {
-            Arrays.fill(chars, '-');
-        }
     }
 
     // Display the rows and columns of the board
@@ -25,7 +19,11 @@ public class Board {
         // Print every row of the board
         for (char[] row : board) {
             for (char counter : row) {
-                System.out.printf("%s ", counter);
+                if (Character.isWhitespace(counter)) {
+                    System.out.print("- ");
+                } else {
+                    System.out.printf("%s ", counter);
+                }
             }
 
             System.out.print('\n');
