@@ -19,5 +19,9 @@ public class App {
 
         System.out.print("Player 2, please enter your name: ");
         player2 = new Player(stdin.nextLine());
+
+        System.out.print('\n');
+        Board board = new Board();
+        board.display();
     }
 }
