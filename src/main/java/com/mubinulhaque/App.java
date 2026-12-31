@@ -9,10 +9,12 @@ public class App {
     public static Player player2;
 
     static void main(String[] args) {
+        // Get the players' names
         stdin = new Scanner(System.in);
 
         enterNames();
 
+        // Thank the players for playing
         System.out.printf("\nThank you for playing, %s and %s!\n", player1.getName(), player2.getName());
     }
 
