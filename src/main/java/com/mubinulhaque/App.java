@@ -10,7 +10,10 @@ public class App {
 
     static void main(String[] args) {
         stdin = new Scanner(System.in);
+
         enterNames();
+
+        System.out.printf("\nThank you for playing, %s and %s!\n", player1.getName(), player2.getName());
     }
 
     public static void enterNames() {
