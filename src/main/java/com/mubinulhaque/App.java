@@ -14,6 +14,14 @@ public class App {
 
         enterNames();
 
+        // Create the board
+        Board board = new Board();
+
+        // Start the game
+        do {
+            board.display();
+        } while (false);
+
         // Thank the players for playing
         System.out.printf("\nThank you for playing, %s and %s!\n", player1.getName(), player2.getName());
     }
@@ -26,7 +34,5 @@ public class App {
         player2 = new Player(stdin.nextLine());
 
         System.out.print('\n');
-        Board board = new Board();
-        board.display();
     }
 }
