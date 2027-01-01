@@ -29,10 +29,10 @@ public class App {
 
     public static void enterNames() {
         System.out.print("Player 1, please enter your name: ");
-        player1 = new Player(stdin.nextLine());
+        player1 = new Player(stdin.nextLine(), 'X');
 
         System.out.print("Player 2, please enter your name: ");
-        player2 = new Player(stdin.nextLine());
+        player2 = new Player(stdin.nextLine(), 'O');
 
         System.out.print('\n');
     }
