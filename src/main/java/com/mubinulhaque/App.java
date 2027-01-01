@@ -19,7 +19,13 @@ public class App {
 
         // Start the game
         do {
+            // Display the board
             board.display();
+            System.out.print('\n');
+
+            // Inform players what their pieces are
+            System.out.printf("%s: %s\n", player1.getName(), player1.getCounter());
+            System.out.printf("%s: %s\n", player2.getName(), player2.getCounter());
         } while (false);
 
         // Thank the players for playing
@@ -28,10 +34,10 @@ public class App {
 
     public static void enterNames() {
         System.out.print("Player 1, please enter your name: ");
-        player1 = new Player(stdin.nextLine());
+        player1 = new Player(stdin.nextLine(), 'X');
 
         System.out.print("Player 2, please enter your name: ");
-        player2 = new Player(stdin.nextLine());
+        player2 = new Player(stdin.nextLine(), 'O');
 
         System.out.print('\n');
     }
