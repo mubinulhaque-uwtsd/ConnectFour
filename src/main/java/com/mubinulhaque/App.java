@@ -19,6 +19,7 @@ public class App {
 
         // Start the game
         do {
+            // Display the board
             board.display();
         } while (false);
 
