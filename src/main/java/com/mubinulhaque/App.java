@@ -21,6 +21,11 @@ public class App {
         do {
             // Display the board
             board.display();
+            System.out.print('\n');
+
+            // Inform players what their pieces are
+            System.out.printf("%s: %s\n", player1.getName(), player1.getCounter());
+            System.out.printf("%s: %s\n", player2.getName(), player2.getCounter());
         } while (false);
 
         // Thank the players for playing
